@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AFZSHA1719_AFZAL_Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <div class="paper">
+      <p>Your receipt</p>
+      <ul id="tape" aria-label="Past answers"></ul>
+    </div>
+    <h1>AFZSHA1719_AFZAL_Calculator</h1>
+    <div class="screen" aria-live="polite">
+      <div id="history"></div>
+      <div id="display">0</div>
+    </div>
+    <div class="keys">
+      <button data-key="C" class="clear">C</button>
+      <button data-key="Backspace" aria-label="Delete">⌫</button>
+      <button data-key="%">%</button>
+      <button data-key="/" class="op">÷</button>
+      <button data-key="7">7</button>
+      <button data-key="8">8</button>
+      <button data-key="9">9</button>
+      <button data-key="*" class="op">×</button>
+      <button data-key="4">4</button>
+      <button data-key="5">5</button>
+      <button data-key="6">6</button>
+      <button data-key="-" class="op">−</button>
+      <button data-key="1">1</button>
+      <button data-key="2">2</button>
+      <button data-key="3">3</button>
+      <button data-key="+" class="op">+</button>
+      <button data-key="0" class="zero">0</button>
+      <button data-key=".">.</button>
+      <button data-key="=" class="equals">=</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
